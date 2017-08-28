@@ -6,7 +6,7 @@ Hexo is a framework for building static websites/blogs and we can write posts wi
 
 - Installation
   * npm install -g hexo-cli
-  * (👆 may have authority issues in mac)  sudo npm install -g -unsafe-perm hexo-cli
+  * (👆 may have authority issues on mac)  sudo npm install -g -unsafe-perm hexo-cli
 
 - Deployment
   * hexo clean // clean the cache
