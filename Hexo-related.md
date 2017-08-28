@@ -10,4 +10,4 @@ Hexo is a framework for building static websites/blogs and we can write posts wi
 
 - Deployment
   * hexo clean // clean the cache
-  * hexo g -d // compile files and the deploy the website, be careful about the deployment before making sure the changes are good
+  * hexo g -d // compile files and then deploy the website, be careful about the deployment before making sure the changes are good
