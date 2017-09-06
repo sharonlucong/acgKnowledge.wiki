@@ -34,5 +34,10 @@ bla bla bla (main body, only in the article)
 
 ```
 
-3. Reference:
+3. Markdown Reference:
 - [markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+
+4. Image Format
+
+- For horizontal image in the post: `-post.h`
+- For vertical image in the post: `-post.vertical`
